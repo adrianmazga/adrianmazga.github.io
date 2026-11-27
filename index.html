@@ -34,8 +34,8 @@
 html{background:var(--bg)}
 body{font-family:"Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif;color:var(--text);line-height:1.65;background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 55%,var(--bg) 100%);min-height:100vh}
 .wrap{max-width:980px;margin:0 auto;padding:0 32px}
-header.hero{position:relative;padding:110px 0 120px;overflow:hidden;border-bottom:1px solid rgba(111,232,224,.15)}
-header.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 85% 20%,rgba(13,88,100,.55),transparent 55%),radial-gradient(circle at 10% 90%,rgba(76,135,124,.25),transparent 50%);pointer-events:none}
+header.hero{position:relative;padding:110px 0 120px;overflow:hidden}
+header.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 85% 20%,rgba(13,88,100,.55),transparent 55%),radial-gradient(circle at 10% 90%,rgba(76,135,124,.25),transparent 50%);pointer-events:none;mask-image:linear-gradient(180deg,#000 45%,transparent 100%);-webkit-mask-image:linear-gradient(180deg,#000 45%,transparent 100%)}
 .grid-lines{position:absolute;inset:0;background-image:linear-gradient(rgba(111,232,224,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(111,232,224,.05) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(180deg,#000,transparent 85%);-webkit-mask-image:linear-gradient(180deg,#000,transparent 85%)}
 .hero .wrap{position:relative}
 .kicker{font-size:.8rem;letter-spacing:.32em;text-transform:uppercase;color:var(--aqua);margin-bottom:18px}
@@ -45,8 +45,8 @@ h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;color:var(--gold)
 .btn{display:inline-flex;align-items:center;gap:12px;margin-top:40px;padding:15px 28px;border-radius:999px;background:var(--aqua);color:var(--bg);font-weight:700;text-decoration:none;font-size:1rem;letter-spacing:.02em;box-shadow:0 0 0 6px rgba(111,232,224,.12),0 10px 30px rgba(0,0,0,.35);transition:transform .15s}
 .btn:hover{transform:translateY(-2px)}
 .btn svg{width:20px;height:20px;fill:var(--bg)}
-.wave{position:absolute;left:0;right:0;bottom:0;width:100%;height:90px;display:block}
-.sig{position:absolute;right:32px;bottom:-14px;width:240px;opacity:.95}
+.wave{position:absolute;left:0;right:0;bottom:0;width:100%;height:90px;display:block;mask-image:linear-gradient(180deg,#000 55%,transparent 100%);-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent 100%)}
+.sig{display:block;width:240px;opacity:.95;margin:0 0 30px auto}
 section{padding:80px 0 10px}
 h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;color:var(--gold);font-size:1.9rem;margin-bottom:22px;display:flex;align-items:center;gap:18px}
 h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--sea),transparent)}
@@ -66,7 +66,7 @@ footer a{color:var(--aqua);text-decoration:none}
 @media (max-width:640px){
  .wrap{padding:0 22px}
  header.hero{padding:70px 0 130px}
- .sig{position:static;display:block;width:170px;margin:34px 0 0 auto}
+ .sig{width:170px;margin:10px 0 24px auto}
  header.hero{padding-bottom:100px}
  section{padding:60px 0 0}
  h2{font-size:1.6rem}
@@ -82,11 +82,6 @@ footer a{color:var(--aqua);text-decoration:none}
     <p class="kicker">Software Quality Assurance</p>
     <h1>Adrian Mazga</h1>
     <p class="headline">Software QA Engineer<span>|</span>IoT &amp; Mobile Testing<span>|</span>AI-assisted QA</p>
-    <a class="btn" href="https://www.linkedin.com/in/adrianmazga/" rel="me noopener" target="_blank">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1V21h-4v-4.9c0-1.17-.02-2.68-1.63-2.68-1.64 0-1.89 1.28-1.89 2.6V21h-4z"/></svg>
-      Connect on LinkedIn
-    </a>
-    <img class="sig" src="semnatura_Adrian_Mazga.png" alt="Adrian Mazga signature">
   </div>
   <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
     <path d="M0 50 C 180 10, 360 90, 540 50 S 900 10, 1080 50 S 1350 80, 1440 45" fill="none" stroke="#6fe8e0" stroke-opacity=".55" stroke-width="1.5"/>
@@ -130,6 +125,10 @@ footer a{color:var(--aqua);text-decoration:none}
     </a>
   </div>
 </main>
+
+<div class="wrap">
+  <img class="sig" src="semnatura_Adrian_Mazga.png" alt="Adrian Mazga signature">
+</div>
 
 <footer>
   <div class="wrap">
