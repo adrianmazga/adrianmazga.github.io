@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://adrianmazga.github.io/sitemap.xml
